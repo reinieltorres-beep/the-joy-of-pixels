@@ -1,0 +1,63 @@
+{
+    "name": "The joy of Pixels",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "arcade-multigame": "github:riknoll/arcade-multigame#314d8a3ff1edc22b7764bbc48985d36fa102c95c",
+        "color-coded-tilemap": "*",
+        "BetterSettings": "github:sargedev/bettersettings#2023.5.1",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "pxt-zoom": "github:kiwiphoenix364/pxt-zoom#v2.0.1",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.4.1",
+        "arcade-text": "github:pelikhan/arcade-image-text#v0.0.4",
+        "arcade-background-scroll": "github:microsoft/arcade-background-scroll#v0.1.2",
+        "Stats": "github:UnsignedArduino/Stats#758e35856bd5565e5d0e25c95cccfac79b7fc168",
+        "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.0.1",
+        "arcade-screen-transitions": "github:riknoll/arcade-screen-transitions#v0.1.0",
+        "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
+        "pxt-scaling": "github:jwunderl/pxt-scaling#v0.1.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v1.12.58",
+        "tag": "v1.12.58",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/584edd3155f56d4d2465bddaa067b5e48a37c430",
+        "target": "2.0.61",
+        "pxt": "8.5.69",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#EFD0AE",
+        "#F6D937",
+        "#F8A153",
+        "#EF6361",
+        "#C7555E",
+        "#501733",
+        "#71323C",
+        "#975E5E",
+        "#755B6C",
+        "#808FAA",
+        "#C4BBB8",
+        "#74A8A2",
+        "#186F5E",
+        "#46A45F",
+        "#88AF92"
+    ]
+}
